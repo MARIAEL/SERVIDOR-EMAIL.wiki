@@ -41,7 +41,7 @@ Vídeo de interés: https://www.youtube.com/watch?v=v9MCuUW5pKs
 ##2.-Definir las características principales de los servidores de correo Microsoft Exchange, Exim, postfix, qmail y sendmail, teniendo en cuanta los siguientes aspectos:  
 
 
-*Microsoft Exchange Server* es un sistema de mensajería que incluye un servidor de correo, un programa de correo electrónico (cliente de correo electrónico) y aplicaciones de trabajo en grupo.  
+***Microsoft Exchange Server*** es un sistema de mensajería que incluye un servidor de correo, un programa de correo electrónico (cliente de correo electrónico) y aplicaciones de trabajo en grupo.  
 
 Tiene dos *propósitos* principales:  
 1.-Exchange Server soporta POP, IMAP, emails web, así como su propio cliente de correo Microsoft Outlook.  
