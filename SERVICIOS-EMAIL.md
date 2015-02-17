@@ -114,7 +114,7 @@ Los mensajes enviados utilizando webmail son unas veinte veces más grandes, ya 
 
 #4.- Formar 4 grupos, cada uno dará las razones a un cliente para elegir un servidor web y no otro.  
 
-**VENTAJAS DE POSTFIX**
+**VENTAJAS DE POSTFIX**  
 1.- Puedes hacer configuraciones de forma que todos tus usuarios estén almacenados en una BD(mysql), de esta forma, evitas agujeros de seguridad al no tener que crear usuarios en tu sistema.  
 2.- Fácil configuración de filtros antispam(spamassassin) y antivirus(clamav, y otros) y gratis.  
 3.- Inmensa posibilidad de crear reglas para el envío/recepción de mail, lo que te permite aplicar mejor las políticas de seguridad de tu empresa.  
