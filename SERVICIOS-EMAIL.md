@@ -47,10 +47,12 @@ Tiene dos *propósitos* principales:
 1.-Exchange Server soporta POP, IMAP, emails web, así como su propio cliente de correo Microsoft Outlook.  
 2.-Exchange Server permite a los usuarios compartir información, ya sea a través de Outlook en sus escritorios o Outlook Web Access a través de un navegador web.  
 
-*Exim (EXperimental Internet Mailer) es un agente de transporte de correo (Mail Transport Agent, usualmente MTA) desarrollado por la Universidad de Cambridge y puede ser utilizado en la mayoría de los sistemas Unix (entre ellos GNU/Linux).   
+***Exim (EXperimental Internet Mailer)*** es un agente de transporte de correo (Mail Transport Agent, usualmente MTA) desarrollado por la Universidad de Cambridge y puede ser utilizado en la mayoría de los sistemas Unix (entre ellos GNU/Linux).   
 Se distribuye sin costo bajo la licencia GNU GPL por lo que es, además, software libre.  
 Tiene una gran flexibilidad en los caminos que pueden seguir los mensajes según su origen y por presentar funcionalidades para control de spam, listas de bloqueo basados en DNS (DNSBL), virus, control de relay, usuarios y dominios virtuales y otros, que se configuran y mantienen en forma más o menos sencilla. El proyecto cuenta con buena documentación, ejemplos y recetas claras de “como hacer” determinadas tareas.  
 En términos generales se destaca que no existen situaciones para las que Exim sea una opción incorrecta y en muchas situaciones se desempeña como la mejor opción.
+
+***Postfix*** es un servidor de correo de software libre / código abierto, un programa informático para el enrutamiento y envío de correo electrónico, creado con la intención de que sea una alternativa más rápida, fácil de administrar y segura al ampliamente utilizado Sendmail.  
 
 
 
