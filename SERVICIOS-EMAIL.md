@@ -35,7 +35,7 @@ El estándar **POP** es el protocolo utilizado para el almacenamiento y organiza
 El protocolo **IMAP** es más moderno y ofrece más posibilidades que POP3. 
 Permite administrar varias bandejas de entrada, varios accesos a la vez o múltiples criterios de organización. 
 
-
+Vídeo de interés: https://www.youtube.com/watch?v=v9MCuUW5pKs
 
 ##2.-Definir las características principales de los servidores de correo Microsoft Exchange, Exim, postfix, qmail y sendmail, teniendo en cuanta los siguientes aspectos:  
 
