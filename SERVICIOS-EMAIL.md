@@ -2,7 +2,16 @@
 
 **Diferencia entre SMTP y POP, POP3, IMAP**  
 
+Existen tres estándares que utilizan actualmente la mayoría de servicios de correo electrónico (email).  
+Estos son el SMTP, el POP3 y el IMAP.  
 
+* El estándar SMTP son las siglas de Simple Mail Transfer Protocol (Protocolo Simple de Transferencia de Correo).   
+
+* POP es el acrónimo de Post Office Protocol (Protocolo de Oficina Postal). POP3 es la tercera versión desarrollada del estándar POP.  
+
+* IMAP (Internet Message Access Protocol) es otro protocolo de almacenamiento más moderno que POP3 y con más posibilidades.  
+
+Aunque pueda sonar algo confuso, POP es el protocolo de almacenamiento de email mientras que SMTP es el protocolo de envío y recepción.
 
 
 
