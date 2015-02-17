@@ -6,10 +6,19 @@ Existen tres estándares que utilizan actualmente la mayoría de servicios de co
 Estos son el SMTP, el POP3 y el IMAP.  
 
 * El estándar SMTP son las siglas de Simple Mail Transfer Protocol (Protocolo Simple de Transferencia de Correo).   
+El protocolo SMTP es el protocolo estándar que permite la transferencia de correo de un servidor a otro mediante una conexión punto a punto.  
+Éste es un protocolo que funciona en línea, encapsulado en una trama TCP/IP. El correo se envía directamente al servidor de correo del destinatario.  
 
-* POP es el acrónimo de Post Office Protocol (Protocolo de Oficina Postal). POP3 es la tercera versión desarrollada del estándar POP.  
+* POP es el acrónimo de Post Office Protocol (Protocolo de Oficina Postal). POP3 es la tercera versión desarrollada del estándar POP. 
+El protocolo POP, como su nombre lo indica, permite recoger el correo electrónico en un servidor remoto (servidor POP). Es necesario para las personas que no están permanentemente conectadas a Internet, ya que así pueden consultar sus correos electrónicos recibidos sin que ellos estén conectados.  
+El protocolo POP3 administra la autenticación utilizando el nombre de usuario y la contraseña. Sin embargo, esto no es seguro, ya que las contraseñas, al igual que los correos electrónicos, circulan por la red como texto sin codificar.    
 
 * IMAP (Internet Message Access Protocol) es otro protocolo de almacenamiento más moderno que POP3 y con más posibilidades.  
+El protocolo IMAP es un protocolo alternativo al de POP3, pero que ofrece más posibilidades:  
+
+IMAP permite administrar diversos accesos de manera simultánea  
+IMAP permite administrar diversas bandejas de entrada  
+IMAP brinda más criterios que pueden utilizarse para ordenar los correos electrónicos  
 
 Aunque pueda sonar algo confuso, POP es el protocolo de almacenamiento de email mientras que SMTP es el protocolo de envío y recepción.
 
