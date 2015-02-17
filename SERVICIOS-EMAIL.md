@@ -54,6 +54,21 @@ En términos generales se destaca que no existen situaciones para las que Exim s
 
 ***Postfix*** es un servidor de correo de software libre / código abierto, un programa informático para el enrutamiento y envío de correo electrónico, creado con la intención de que sea una alternativa más rápida, fácil de administrar y segura al ampliamente utilizado Sendmail.  
 
+***qmail*** es un servidor de correo electrónico (SMTP) hecho para Unix. Utiliza el formato maildir para almacenar mensajes (un archivo por mensaje), eliminando varios problemas asociados al manejo del formato mbox. Qmail es distribuido como código fuente (sourcecode), escrito en lenguaje C.  
+
+El programa está estructurado en módulos que se ejecutan de manera separada, añadiendo por ello un nivel extra de seguridad:  
+Atiende las transacciones SMTP entrantes y pone los mensajes en la cola.  
+Gestiona la cola, almacenando los mensajes e invocando a qmail-send.  
+Inicia la entrega de mensajes en cola a los destinatarios locales o remotos.  
+Envían los mensajes salientes a los servidores SMTP donde radican los destinatarios.  
+Distribuye los mensajes entrantes a sus destinatarios locales.  
+
+Qmail tiene reputación de ser muy seguro, además de rápido y eficiente.  
+
+Sendmail es calificado de "inseguro", y con justa razón. Tiene una larga historia de "vulnerabilidades" que han conminado a algunos administradores a optar por soluciones supuestamente más seguras como postfix y qmail.  
+Es "legendario", en el sentido que es una de las utilidades más antiguas de los sistemas Unix, se proporciona en prácticamente todas sus variantes (y también en Linux), es el servidor de email más utilizado a nivel mundial, y sorprendéntemente es a la vez una de las utilidades menos "dominadas" por los administradores debido a lo antes indicado así como a una muy deficiente documentación.  
+
+
 
 
 **Seguridad**  
